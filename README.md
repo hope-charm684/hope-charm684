@@ -1,16 +1,18 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**hope-charm684/hope-charm684** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **hope-charm684**, a database geek.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Performance matters
+- 🤔 Exploring new technologies
+- 🌟 Open source enthusiast
+- 👯 Looking to collaborate on open source
+
+## Tech
+
+`Sinatra` `PHP` `GraphQL`
+
+---
+
+_Yes js frameworks please._
